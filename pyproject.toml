@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "server-topo"
 version = "0.1.0"
-description = "Sanitized, LLM-ready Linux server forensics & topology snapshotter with gitleaks gating."
+description = "Bridge the gap between live Linux servers and Google AI Studio with sanitized, gitleaks-gated topology snapshots."
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
