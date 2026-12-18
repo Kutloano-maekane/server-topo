@@ -12,7 +12,7 @@ A zero-dependency Linux server forensics & topology snapshotter that generates s
 - **Fail-Closed Security:** Built-in regex secret scrubber + `gitleaks` gate before syncing.
 
 ## Install
-    pip install git+https://github.com/YOUR_USERNAME/server-topo.git
+    pipx install git+https://github.com/YOUR_USERNAME/server-topo.git
 
 ## Usage
     srvtopo scan --out-dir ./docs/topology --scan-roots /opt /srv
